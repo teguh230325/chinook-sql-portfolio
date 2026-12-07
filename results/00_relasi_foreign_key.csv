@@ -1,0 +1,12 @@
+﻿Nama_Tabel,Kolom_FK,Tabel_Rujukan,Kolom_Rujukan
+album,ArtistId,artist,ArtistId
+customer,SupportRepId,employee,EmployeeId
+employee,ReportsTo,employee,EmployeeId
+invoice,CustomerId,customer,CustomerId
+invoiceline,InvoiceId,invoice,InvoiceId
+invoiceline,TrackId,track,TrackId
+playlisttrack,PlaylistId,playlist,PlaylistId
+playlisttrack,TrackId,track,TrackId
+track,AlbumId,album,AlbumId
+track,GenreId,genre,GenreId
+track,MediaTypeId,mediatype,MediaTypeId
